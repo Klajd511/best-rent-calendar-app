@@ -1,6 +1,6 @@
 {
- "version": "1.23.0",
- "date": "2026-11-21",
- "url": "https://github.com/Klajd511/best-rent-calendar-app/raw/main/Best-Rent-Fleet-Calendar-1.23.0.apk",
- "notes": "• New Best Rent look: brand colours, fonts, logo, app icon and start screen\n• Smooth motion: numbers count up, charts grow in, swipe sheets down to close\n• Galaxy Fold: two-column Home and Statistics, booking details open beside the calendar\n• Statistics: plain-language insights, monthly revenue targets and price pressure by category\n• Profit per car from your expenses export (Excel, CSV or JSON)\n• Share a month summary as an image or WhatsApp text"
+ "version": "1.24.0",
+ "date": "2026-11-22",
+ "url": "https://github.com/Klajd511/best-rent-calendar-app/raw/main/Best-Rent-Fleet-Calendar-1.24.0.apk",
+ "notes": "• Lighter design: light grey page with white cards, cool greys instead of beige\n• One calm font; the wide brand font stays in the logo\n• Red only for the + button, today and problems\n• Statistics: period, comparison and filters in one compact row\n• Numbers in one card instead of six boxes\n• Bigger text across Calendar, Today, Bookings, Fleet, Statistics and Settings"
 }
