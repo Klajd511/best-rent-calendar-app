@@ -1,6 +1,6 @@
 {
- "version": "1.24.0",
- "date": "2026-11-22",
- "url": "https://github.com/Klajd511/best-rent-calendar-app/raw/main/Best-Rent-Fleet-Calendar-1.24.0.apk",
- "notes": "• Lighter design: light grey page with white cards, cool greys instead of beige\n• One calm font; the wide brand font stays in the logo\n• Red only for the + button, today and problems\n• Statistics: period, comparison and filters in one compact row\n• Numbers in one card instead of six boxes\n• Bigger text across Calendar, Today, Bookings, Fleet, Statistics and Settings"
+ "version": "1.25.0",
+ "date": "2026-12-07",
+ "url": "https://github.com/Klajd511/best-rent-calendar-app/raw/main/Best-Rent-Fleet-Calendar-1.25.0.apk",
+ "notes": "ONE-TIME REINSTALL. This version has a new signing key, so tapping Update shows \"App not installed\". Do this once instead:\n1. Import / Export → Back up now (saves to Downloads/Best Rent)\n2. Uninstall Best Rent Fleet Calendar\n3. Open the downloaded file and install it\n4. On the first screen tap \"Restore a backup\" and pick that backup file\nIf you use phone sync, enter the sync token again in Settings.\nAfter this, future updates install normally with Update.\n\nWhat's new\n• Delete, cancel and reset ask in a clear in-app dialog\n• New booking shows the live price sum (3 days × €40 = €120)\n• Search from Home opens Bookings and finds past bookings too\n• Fleet search finds a car by its current client's name\n• Friendly dates in messages (Tue 1 Dec)\n• Statistics and Home open about twice as fast\n• Dark mode, contrast and bigger tap targets fixed\n• Two columns on the open Fold\n• Restore a backup straight from the first screen"
 }
