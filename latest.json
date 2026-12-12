@@ -1,6 +1,6 @@
 {
- "version": "1.26.0",
- "date": "2026-12-07",
- "url": "https://github.com/Klajd511/best-rent-calendar-app/raw/main/Best-Rent-Fleet-Calendar-1.26.0.apk",
- "notes": "On 1.25: just tap Update. Your bookings stay.\n\nStill on 1.24 or older? Reinstall once (new signing key, Update shows \"App not installed\"):\n1. Import / Export → Back up now (saves to Downloads/Best Rent)\n2. Uninstall Best Rent Fleet Calendar\n3. Open the downloaded file and install it\n4. On the first screen tap \"Restore a backup\" and pick that file\nIf you use phone sync, enter the sync token again in Settings.\n\nWhat's new in 1.26\n• Calendar scrolls much more smoothly in busy months\n• Booking names stay readable at the left edge without slowing the scroll\n• The month label updates as soon as you stop scrolling\n\nFrom 1.25\n• Delete, cancel and reset ask in a clear in-app dialog\n• New booking shows the live price sum\n• Search finds past bookings and cars by current client\n• Faster Statistics and Home, dark mode and contrast fixes\n• Restore a backup straight from the first screen"
+ "version": "1.27.0",
+ "date": "2026-12-12",
+ "url": "https://github.com/Klajd511/best-rent-calendar-app/raw/main/Best-Rent-Fleet-Calendar-1.27.0.apk",
+ "notes": "On 1.25 or 1.26: just tap Update. Your bookings stay.\n\nWhat's new in 1.27\n• AI bookings: new Free option. Free models need no credits and allow 50 requests a day (1,000 after buying $10 of credits). The app asks once, because free providers may log the voucher.\n• Clear AI errors: the app now says whether your balance is used up, the key's limit is reached, or the free daily limit is hit.\n• Test shows how much credit is left on your key, and warns if it can't cover one voucher read.\n• Open Fold: Settings and AI bookings are back in the bottom bar.\n\nStill on 1.24 or older? Reinstall once (new signing key):\n1. Import / Export → Back up now\n2. Uninstall the app\n3. Install the downloaded file\n4. On the first screen tap \"Restore a backup\""
 }
